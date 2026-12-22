@@ -94,6 +94,13 @@ export interface PeerSeatInfo {
 export interface PeerStateEventMsg {
   type: "peer_state";
   seats: PeerSeatInfo[];
+  yourSeat?: SeatId; // sent to a specific joiner to tell them their assigned seat
+}
+
+export interface JoinRoomEventMsg {
+  type: "join_room";
+  displayName: string;
+  joinerUid: string;
 }
 
 export type NetEventMsg =
@@ -105,4 +112,5 @@ export type NetEventMsg =
   | HoopMissedEventMsg
   | CrashEventMsg
   | RunEndEventMsg
-  | PeerStateEventMsg;
+  | PeerStateEventMsg
+  | JoinRoomEventMsg;

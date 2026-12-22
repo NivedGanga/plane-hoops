@@ -21,7 +21,7 @@ import {
   Hoop,
 } from "./sim/types";
 import { KeyboardTracker } from "./input/keyboard";
-import { WebRTCPeer, fetchTurnServers, IceServerConfig } from "./net/webrtc";
+import { WebRTCPeer, fetchTurnServers, IceServerConfig, listenForJoiners } from "./net/webrtc";
 import { FlightRenderer } from "./render/scene";
 import {
   submitLeaderboardRecord,
